@@ -1,2 +1,15 @@
 # APPM-4350-Age-of-the-Earth-
-This is the repository for the code concerning the calculations and the visuals for the project, all of which should be done in matlab. Feel free to add to the readme, I will go back and edit it when we submit our code.  
+
+This is the repository for the code concerning the APPM 4350 Age of the Earth project by Caleb Farr, Tater Lange, and Andrew Yates.
+
+The script 'RadiallySymmetricConductionWithRadiogenicHeating.m' is the main script to run that produces results relevant to the model that includes only radiogenic heating and mantle conduction, as well as the model that includes mantle convection on top of those two.
+
+The script 'RadiallySymmetricCoolingCore.m' is the main script to run that produces results relevant to the model that includes a cooling core on top of the aforementioned three phenomena.
+
+The 'ThermalEvolutionForCoolingCase.m' script produces the thermal evolution simulation for the cooling core case.
+
+The 'ThermalEvolutionForT_r.m' script produces the thermal evolution simulation for the radiogenic heating and mantle conduction only case.
+
+The 'ThermalEvolutionForT_reff.m' script produces the thermal evolution simulation for the radiogenic heating and mantle conduction and convection case.
+
+All other scripts may be read but should not be edited or ran stand-alone, as they are functions used in the main scripts.

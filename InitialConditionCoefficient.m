@@ -10,9 +10,7 @@ d   = r_s - r_c;                         % shell (annulus) thickness
 
 
 T_B = SteadyStateSolution(r);   % steady state             
-IC  = T_0(:) - T_B;  
-                     
-
+IC  = T_0 - T_B;   
 phi  = zeros(numel(T_0), nmax);
 
     for n = 1:nmax

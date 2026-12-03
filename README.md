@@ -2,6 +2,8 @@
 
 This is the repository for the code concerning the APPM 4350 Age of the Earth project by Caleb Farr, Tater Lange, and Andrew Yates.
 
+To run the program, ensure that the Symbolic Math Toolbox MATLAB package is installed.
+
 The script 'RadiallySymmetricConductionWithRadiogenicHeating.m' is the main script to run that produces results relevant to the model that includes only radiogenic heating and mantle conduction, as well as the model that includes mantle convection on top of those two.
 
 The script 'RadiallySymmetricCoolingCore.m' is the main script to run that produces results relevant to the model that includes a cooling core on top of the aforementioned three phenomena.

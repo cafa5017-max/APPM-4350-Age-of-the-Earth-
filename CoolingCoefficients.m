@@ -1,4 +1,7 @@
 function [phi, q, qcore] = CoolingCoefficients(s, K)
+% All coeeficents for the Robin (cooling) case are located here for
+% simplicty and time
+
 
 run('Parameters.m')
 

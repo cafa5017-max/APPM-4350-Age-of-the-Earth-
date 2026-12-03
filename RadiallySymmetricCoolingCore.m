@@ -2,12 +2,18 @@ close all
 clear
 clc
 
+% To access coefficeients please go to CoolingCoreCoefficients, which
+% contains all the coefficients for the Robin case
+
+% Also sorry for the lack of comments, this code was created at the final
+% second
+
 run('Parameters.m')
 
 syms r t u
 [s, lambd] = eigen_robin(r_c, r_s, 0, 1, nmax);
 
-z = r_s - r_c;
+z = r_s - r_c;  % since z = -d
 Ra = (rho * g * a_v * (T_c - T_s) * z^3) / (mu * k);
 Nu = 0.225 * (Ra)^(1/3);
 k_eff = Nu * k;

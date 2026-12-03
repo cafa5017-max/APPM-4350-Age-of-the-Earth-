@@ -1,8 +1,12 @@
 
 % plot_eigen.m  -- eigenvalues for the Robin condition, one plot
 % tan(sqrt(lambda)*d) = sqrt(lambda)/beta,   d = r_c - r_s,   beta = 1/r_c + B/K
-clear; clc; close all
-r_c = 3.485e6;  r_s = 6.371e6;  d = r_c - r_s;     % d negative
+clear
+clc
+close all
+
+run('Parameters.m')
+d = r_c - r_s;     % d negative
 B   = 5.5e-5;                                      % heat transfer coefficient (W/m^2/K)
 K   = 621.27;                                      % effective conductivity K_eff (W/m/K)
 nB  = 6;

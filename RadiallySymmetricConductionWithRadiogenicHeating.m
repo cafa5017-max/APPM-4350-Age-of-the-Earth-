@@ -148,7 +148,7 @@ dTdr_fun = matlabFunction(diff(T_reff, r), 'Vars', [r t], 'Optimize', false);
 fprintf('\nGradient function built in %.1f s\n', toc)
 Qfun = @(rr, tt) -K_eff .* dTdr_fun(rr, tt) .* 4*pi*rr.^2 / 1e12;   % TW through radius rr
 
-t_Q = linspace(0.01, 10, 4000) * Gyr;  % skip t = 0 (flux is singular there)
+t_Q = linspace(0.01, 10, 4000) * Gyr;  % skip t = 0 (as flux is singular there)
 Q_t = Qfun(r_s, t_Q);                  % surface heat flow, TW
 
 t46 = NaN;

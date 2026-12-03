@@ -5,8 +5,9 @@ clc
 % To access coefficeients please go to CoolingCoreCoefficients, which
 % contains all the coefficients for the Robin case
 
-% Also sorry for the lack of comments, this code was created at the final
-% second
+% Also sorry for the lack of comments, time did not permit the ability to
+% put them in. If I have time I will go back and insert comments expaining
+% what the code is doing and variables mean
 
 run('Parameters.m')
 

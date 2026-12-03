@@ -1,6 +1,6 @@
 
 % plot_eigen.m  -- eigenvalues for the Robin condition, one plot
-% tan(sqrt(lambda)*d) = sqrt(lambda)/beta,   d = r_c - r_s,   beta = 1/r_c + B/K
+% tan(sqrt(lambda)*d) = sqrt(lambda)/b,   d = r_c - r_s,   b = 1/r_c + B/K
 clear
 clc
 close all
@@ -21,7 +21,7 @@ tn = tan(m*d);  tn(abs(tn) > 30) = NaN;            % break the curve at the asym
  
 figure('Color','w')
 plot(m*sc, tn, 'b', 'LineWidth', 1.3); hold on      % tan(sqrt(lambda) d)
-plot(m*sc, m/b, 'r', 'LineWidth', 1.3)           % sqrt(lambda)/beta, positive slope 1/beta
+plot(m*sc, m/b, 'r', 'LineWidth', 1.3)           % sqrt(lambda)/b, positive slope 1/beta
 plot(s*sc, s/b, 'ko', 'MarkerFaceColor', 'k')  % eigenvalues = intersections
 for n = 1:nB
     text(s(n)*sc, s(n)/b, sprintf('  n=%d', n), 'VerticalAlignment','top')

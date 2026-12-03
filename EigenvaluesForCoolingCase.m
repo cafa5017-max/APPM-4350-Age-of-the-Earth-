@@ -6,7 +6,8 @@ clc
 close all
 
 run('Parameters.m')
-d = r_c - r_s;     % d should be negative                                     % effective conductivity K_eff (W/m/K)
+d = r_c - r_s;     % d negative                                    
+K   = 621.27;                                      % effective conductivity K_eff (W/m/K)
 nB  = 6;
  
 [s, lambda] = eigen_robin(r_c, r_s, B, K, nB);    % s = sqrt(lambda) (1/m)

@@ -32,7 +32,7 @@ V = 4/3 * pi * (r_s^3 - r_c^3); % Volume of the mantle
 
 rho = M / V; % Mantle density 
 
-a_v = 3 * 1e-5; % Volumetric coefficient of thermal expansion. It is worth noting that this value gets smaller with depth, however this is the most agreed up value to use
+b_v = 3 * 1e-5; % Volumetric coefficient of thermal expansion. It is worth noting that this value gets smaller with depth, however this is the most agreed up value to use
 
 g = 10; % mean gravity of the mantle, worth noting that this value increases with depth.
 

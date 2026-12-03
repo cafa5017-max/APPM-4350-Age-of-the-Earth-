@@ -14,7 +14,7 @@ syms r t u
 [s, lambd] = eigen_robin(r_c, r_s, 0, 1, nmax);
 
 z = r_s - r_c;  % since z = -d
-Ra = (rho * g * a_v * (T_c - T_s) * z^3) / (mu * k);
+Ra = (rho * g * b_v * (T_c - T_s) * z^3) / (mu * k);
 Nu = 0.225 * (Ra)^(1/3);
 k_eff = Nu * k;
 K_eff = rho * c * k_eff;

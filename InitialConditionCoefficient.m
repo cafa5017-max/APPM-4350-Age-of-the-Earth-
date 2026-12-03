@@ -10,10 +10,8 @@ d   = r_s - r_c;                         % shell (annulus) thickness
 
 
 T_B = SteadyStateSolution(r);   % steady state             
-IC  = T_0(:) - T_B;   % T_0 is the initial condition both of which is defined in a separte script defined "ParametersForInitialConditionCoefficient.m"
-                      % T_B is the steady-state solution (partial(T)/partial(t) = 0)
-
-nmax = 20; % Number of modes 
+IC  = T_0(:) - T_B;  
+                     
 
 phi  = zeros(numel(T_0), nmax);
 

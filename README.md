@@ -2,6 +2,8 @@
 
 Also please note that the only time the coefficients or anything is evaluated into closed form is in the simulations. I will make a point to go back so that everything is in closed form so the model runs more efficiently. Till then, highermode counts may take a while to run. I have added in a count that determines how long the code is running, so you can get an idea for how long it may take to generate. 
 
+double command should also be added, for the time being, to add precision to the evaluated integrals
+
 This is the repository for the code concerning the APPM 4350 Age of the Earth project by Caleb Farr, Tater Lange, and Andrew Yates.
 
 To run the program, ensure that the Symbolic Math Toolbox MATLAB package is installed.

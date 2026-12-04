@@ -43,7 +43,7 @@ T_r = SteadyStateSolution(r) + sum(T_h);
 %% Efficitive diffusivity case; Dirichlet BC %%
 
 z = r_s - r_c; 
-Ra = (rho * g * a_v * (T_c - T_s) * z^3) / (mu * k);
+Ra = (rho * g * b_v * (T_c - T_s) * z^3) / (mu * k);
 Nu = 0.225 * (Ra)^(1/3);
 k_eff = Nu * k; 
 T_eff = sym(zeros(1, nmax));
@@ -61,7 +61,10 @@ for n = 1 : nmax
 
 % Run a check on run time for higher mode count. For reference n = 1000 should be ~ 20 min         
         %if mod(n,50) == 0, fprintf('mode %d of %d, %.0f s\n', n, nmax, toc), end 
-   
+   %% IMPORTANT
+
+% Please note that this was on my machine and with omptimal internet
+% connection 
 end
 
 T_reff = SteadyStateSolution(r) + sum(T_eff);

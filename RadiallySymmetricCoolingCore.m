@@ -38,6 +38,13 @@ for n = 1 : nmax
     coeff(n) = phi(n).*exp(-b_eff.*t) + Iso_n(n);
     T_eff(n) = coeff(n) .* (sin(lambd_n .* (r - r_s))/r);
 
+% Run a check on run time for higher mode count. For reference n = 1000 should be ~ 20 min         
+        %if mod(n,50) == 0, fprintf('mode %d of %d, %.0f s\n', n, nmax, toc), end 
+   %% IMPORTANT
+
+% Please note that this was on my machine and with omptimal internet
+% connection 
+
 end
 
 T_reff = SteadyStateCooling(r, t, K_eff) + sum(T_eff);

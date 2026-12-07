@@ -1,5 +1,3 @@
-
-
 clear
 clc
 close all

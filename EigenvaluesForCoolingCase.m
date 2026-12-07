@@ -1,6 +1,5 @@
 
-% plot_eigen.m  -- eigenvalues for the Robin condition, one plot
-% tan(sqrt(lambda)*d) = sqrt(lambda)/b,   d = r_c - r_s,   b = 1/r_c + B/K
+
 clear
 clc
 close all
@@ -10,18 +9,18 @@ d = r_c - r_s;     % d negative
 K   = 621.27;                                      % effective conductivity K_eff (W/m/K)
 nB  = 6;
  
-[s, lambda] = eigen_robin(r_c, r_s, B, K, nB);    % s = sqrt(lambda) (1/m)
+[s, lambda] = eigen_robin(r_c, r_s, B, K, nB);    % s = sqrt(lambda); [1/m]
 b = 1/r_c + B/K;
  
 disp(table((1:nB).', s.', lambda.', 'VariableNames',{'n','sqrt_lambda_1_per_m','lambda_1_per_m2'}))
  
-sc  = 1e6;                                          % plot sqrt(lambda) in units of 1e-6 1/m
-m  = linspace(1e-9, (nB+0.5)*pi/(-d), 30000);      % sqrt(lambda) axis (1/m)
+sc  = 1e6;                                          % plot sqrt(lambda); [1e-6 1/m]
+m  = linspace(1e-9, (nB+0.5)*pi/(-d), 30000);      % sqrt(lambda) axis
 tn = tan(m*d);  tn(abs(tn) > 30) = NaN;            % break the curve at the asymptotes
  
 figure('Color','w')
 plot(m*sc, tn, 'b', 'LineWidth', 1.3); hold on      % tan(sqrt(lambda) d)
-plot(m*sc, m/b, 'r', 'LineWidth', 1.3)           % sqrt(lambda)/b, positive slope 1/beta
+plot(m*sc, m/b, 'r', 'LineWidth', 1.3)           % sqrt(lambda)/b, positive slope 1/b
 plot(s*sc, s/b, 'ko', 'MarkerFaceColor', 'k')  % eigenvalues = intersections
 for n = 1:nB
     text(s(n)*sc, s(n)/b, sprintf('  n=%d', n), 'VerticalAlignment','top')
